@@ -49,7 +49,7 @@
 
   <text x="25" y="68" class="icon">★</text>
   <text x="50" y="68" class="label">Total de estrelas:</text>
-  <text x="220" y="68" class="number">0</text>
+  <text x="220" y="68" class="number">1</text>
 
   <text x="25" y="96" class="icon">●</text>
   <text x="50" y="96" class="label">Total de commits:</text>
